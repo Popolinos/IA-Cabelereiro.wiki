@@ -1,1 +1,1 @@
-Welcome to the IA-Cabelereiro wiki!
+# Welcome to the IA-Cabelereiro wiki!
