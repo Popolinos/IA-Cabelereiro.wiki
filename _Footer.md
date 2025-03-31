@@ -1,1 +1,0 @@
-## O futuro do salão de beleza
