@@ -1,2 +1,2 @@
 # Welcome to the IA-Cabelereiro wiki!
-# o
+# O futuro do salão de beleza
