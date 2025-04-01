@@ -1,19 +1,41 @@
-## Nome da Tarefa: Escolha do Tipo de Corte
+## Nome da Tarefa: Avaliação da fidelidade da IA
 
-Dados de entrada:
+### Dados de entrada:
 
-– Acesso do cliente à interface do tablet.
+– Feedback positivo ou negativo do cliente, com base no quão fiél foram as fotos modeladas pela IA.
 
-– Exibição de opções de corte segmentadas por gênero (masculino ou feminino).
+### Detalhamento do passo a passo da tarefa:
 
-Detalhamento do passo a passo da tarefa:
+a. cliente recebe um sistema de avaliação com estrelas que vão desde 1 a 5. Com uma aba para comentários.
 
-a. O cliente inicia o atendimento no sistema, acessando a interface interativa.
+b. Ao avaliar a IA, o sistema mostra uma mensagem agradecendo e retorna para o menu inicial.
 
-b. O sistema apresenta as opções de corte divididas em “Masculino” e “Feminino”.
+### Dados de Saída: Notificação ao cabelereiro se a IA está tendo um bom desempenho com os cliente.
 
-c. O cliente seleciona a opção desejada, informando sua preferência inicial.
+## Nome da Tarefa: Armazenamento do feedback
 
-d. A escolha é confirmada e registrada para direcionar a próxima etapa.
+### Dados de entrada:
 
-Dados de Saída: Registro da escolha (tipo de corte definido), que será utilizado para filtrar os modelos.
+– Feedback positivo ou negativo do cliente é armazenado dentro do sistema
+
+### Detalhamento do passo a passo da tarefa:
+
+a. O  sistema recebe as informações da satisfação do cliente.
+
+b. O sistema armazena as informações para futuramente receber ajustes e melhorias.
+
+### Dados de Saída: O feedback armazenado.
+
+## Nome da Tarefa: Revisão do cabeleireiro
+
+### Dados de entrada: 
+
+– Feedback armazenado
+
+### Detalhamento do passo a passo da tarefa:
+
+a. O  cabeleireiro acessa o armazenamento de feedback da IA.
+
+b. O cabeleireiro recebe o feedback e tenta melhorar o sistema.
+
+### Dados de Saída: Cabelereiro ciente da visão dos clientes
