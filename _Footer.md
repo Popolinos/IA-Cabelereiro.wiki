@@ -1,5 +1,7 @@
 Dados de entrada:
+
 – Acesso do cliente à interface do tablet;
+
 – Exibição de opções de corte segmentadas por gênero (masculino ou feminino).
 
 Detalhamento do passo a passo da tarefa:
