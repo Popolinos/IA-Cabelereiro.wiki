@@ -10,7 +10,9 @@ a. cliente recebe um sistema de avaliação com estrelas que vão desde 1 a 5. C
 
 b. Ao avaliar a IA, o sistema mostra uma mensagem agradecendo e retorna para o menu inicial.
 
-### Dados de Saída: Notificação ao cabelereiro se a IA está tendo um bom desempenho com os cliente.
+### Dados de Saída: 
+
+Notificação ao cabelereiro se a IA está tendo um bom desempenho com os cliente.
 
 ## Nome da Tarefa: Armazenamento do feedback
 
@@ -24,7 +26,9 @@ a. O  sistema recebe as informações da satisfação do cliente.
 
 b. O sistema armazena as informações para futuramente receber ajustes e melhorias.
 
-### Dados de Saída: O feedback armazenado.
+### Dados de Saída: 
+
+O feedback armazenado.
 
 ## Nome da Tarefa: Revisão do cabeleireiro
 
@@ -38,4 +42,6 @@ a. O  cabeleireiro acessa o armazenamento de feedback da IA.
 
 b. O cabeleireiro recebe o feedback e tenta melhorar o sistema.
 
-### Dados de Saída: Cabelereiro ciente da visão dos clientes
+### Dados de Saída: 
+
+Cabelereiro ciente da visão dos clientes
